@@ -1,3 +1,5 @@
+# Fork de cloudflare/security-audit-skill au commit ff8913ca, plus la seule PR #318 (comptage des routes Spring `@RequestMapping` et option `--with entry-point`), en attendant sa fusion en amont. Aucune autre modification
+
 # security-audit
 
 A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.
