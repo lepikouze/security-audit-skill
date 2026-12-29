@@ -1,3 +1,11 @@
+> **Fork note.** This is a fork of
+> [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+> at commit `ff8913ca`, with only
+> [PR #318](https://github.com/cloudflare/security-audit-skill/pull/318) applied:
+> `advise.cjs` counts Spring method-level `@RequestMapping` routes (class-level
+> prefixes are still ignored) and accepts `--with entry-point`. No other change.
+> Temporary fork until the fix is merged upstream. Original MIT license kept.
+
 # security-audit
 
 A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.
